@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="980" viewBox="0 0 1680 980" role="img" aria-labelledby="title desc">
+  <title id="title">Risk Matrix 5×5 สำหรับตัวอย่าง RAG–PDPA</title>
+  <desc id="desc">ตารางความเสี่ยงห้าคูณห้า แสดงผลกระทบคงที่ระดับ 4 Major และโอกาสเกิดลดจาก 4 Likely เป็น 3 Possible และ 2 Unlikely หลังเพิ่มมาตรการควบคุม ทำให้คะแนนลดจาก 16 High เป็น 12 High และ 8 Medium</desc>
+
+  <defs>
+    <style>
+      text { font-family: "Noto Sans Thai", "Thonburi", "Tahoma", "Arial", sans-serif; fill: #172033; }
+      .title { font-size: 40px; font-weight: 700; fill: #173f6b; }
+      .subtitle { font-size: 22px; fill: #4d5b6c; }
+      .axis-title { font-size: 24px; font-weight: 700; fill: #173f6b; }
+      .axis-label { font-size: 18px; font-weight: 600; }
+      .axis-detail { font-size: 15px; fill: #4d5b6c; }
+      .score { font-size: 21px; font-weight: 700; }
+      .legend-title { font-size: 26px; font-weight: 700; fill: #173f6b; }
+      .legend-head { font-size: 21px; font-weight: 700; }
+      .legend-text { font-size: 18px; fill: #334155; }
+      .marker-number { font-size: 23px; font-weight: 700; fill: #ffffff; text-anchor: middle; dominant-baseline: middle; }
+      .small { font-size: 16px; fill: #4d5b6c; }
+      .note-head { font-size: 20px; font-weight: 700; fill: #173f6b; }
+      .note-text { font-size: 17px; fill: #334155; }
+      .grid-cell { stroke: #ffffff; stroke-width: 3; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#173f6b"/>
+    </marker>
+  </defs>
+
+  <rect width="1680" height="980" fill="#ffffff"/>
+
+  <text x="72" y="62" class="title">Risk Matrix 5×5: ตัวอย่าง RAG–PDPA</text>
+  <text x="72" y="104" class="subtitle">ผลกระทบคงเดิมที่ Major (4) แต่ Controls ที่มีหลักฐานรองรับช่วยลด Likelihood</text>
+
+  <!-- Matrix cells: rows are Likelihood 5 to 1; columns are Impact 1 to 5. -->
+  <g aria-label="Risk matrix">
+    <!-- Likelihood 5: scores 5, 10, 15, 20, 25 -->
+    <rect x="280" y="190" width="120" height="120" fill="#ffe39a" class="grid-cell"/>
+    <rect x="400" y="190" width="120" height="120" fill="#f7b267" class="grid-cell"/>
+    <rect x="520" y="190" width="120" height="120" fill="#f7b267" class="grid-cell"/>
+    <rect x="640" y="190" width="120" height="120" fill="#e46c6c" class="grid-cell"/>
+    <rect x="760" y="190" width="120" height="120" fill="#e46c6c" class="grid-cell"/>
+
+    <!-- Likelihood 4: scores 4, 8, 12, 16, 20 -->
+    <rect x="280" y="310" width="120" height="120" fill="#b9dda5" class="grid-cell"/>
+    <rect x="400" y="310" width="120" height="120" fill="#ffe39a" class="grid-cell"/>
+    <rect x="520" y="310" width="120" height="120" fill="#f7b267" class="grid-cell"/>
+    <rect x="640" y="310" width="120" height="120" fill="#f7b267" class="grid-cell"/>
+    <rect x="760" y="310" width="120" height="120" fill="#e46c6c" class="grid-cell"/>
+
+    <!-- Likelihood 3: scores 3, 6, 9, 12, 15 -->
+    <rect x="280" y="430" width="120" height="120" fill="#b9dda5" class="grid-cell"/>
+    <rect x="400" y="430" width="120" height="120" fill="#ffe39a" class="grid-cell"/>
+    <rect x="520" y="430" width="120" height="120" fill="#ffe39a" class="grid-cell"/>
+    <rect x="640" y="430" width="120" height="120" fill="#f7b267" class="grid-cell"/>
+    <rect x="760" y="430" width="120" height="120" fill="#f7b267" class="grid-cell"/>
+
+    <!-- Likelihood 2: scores 2, 4, 6, 8, 10 -->
+    <rect x="280" y="550" width="120" height="120" fill="#b9dda5" class="grid-cell"/>
+    <rect x="400" y="550" width="120" height="120" fill="#b9dda5" class="grid-cell"/>
+    <rect x="520" y="550" width="120" height="120" fill="#ffe39a" class="grid-cell"/>
+    <rect x="640" y="550" width="120" height="120" fill="#ffe39a" class="grid-cell"/>
+    <rect x="760" y="550" width="120" height="120" fill="#f7b267" class="grid-cell"/>
+
+    <!-- Likelihood 1: scores 1, 2, 3, 4, 5 -->
+    <rect x="280" y="670" width="120" height="120" fill="#b9dda5" class="grid-cell"/>
+    <rect x="400" y="670" width="120" height="120" fill="#b9dda5" class="grid-cell"/>
+    <rect x="520" y="670" width="120" height="120" fill="#b9dda5" class="grid-cell"/>
+    <rect x="640" y="670" width="120" height="120" fill="#b9dda5" class="grid-cell"/>
+    <rect x="760" y="670" width="120" height="120" fill="#ffe39a" class="grid-cell"/>
+
+    <rect x="280" y="190" width="600" height="600" fill="none" stroke="#173f6b" stroke-width="3"/>
+
+    <!-- Cell scores -->
+    <g text-anchor="middle" dominant-baseline="middle" class="score">
+      <text x="340" y="250">5</text><text x="460" y="250">10</text><text x="580" y="250">15</text><text x="700" y="250">20</text><text x="820" y="250">25</text>
+      <text x="340" y="370">4</text><text x="460" y="370">8</text><text x="580" y="370">12</text><text x="700" y="344">16</text><text x="820" y="370">20</text>
+      <text x="340" y="490">3</text><text x="460" y="490">6</text><text x="580" y="490">9</text><text x="700" y="464">12</text><text x="820" y="490">15</text>
+      <text x="340" y="610">2</text><text x="460" y="610">4</text><text x="580" y="610">6</text><text x="700" y="584">8</text><text x="820" y="610">10</text>
+      <text x="340" y="730">1</text><text x="460" y="730">2</text><text x="580" y="730">3</text><text x="700" y="730">4</text><text x="820" y="730">5</text>
+    </g>
+
+    <!-- RAG–PDPA path at Impact 4 -->
+    <path d="M700 386 L700 474" fill="none" stroke="#173f6b" stroke-width="7" marker-end="url(#arrow)"/>
+    <path d="M700 506 L700 594" fill="none" stroke="#173f6b" stroke-width="7" marker-end="url(#arrow)"/>
+    <circle cx="700" cy="370" r="25" fill="#173f6b" stroke="#ffffff" stroke-width="4"/>
+    <circle cx="700" cy="490" r="25" fill="#173f6b" stroke="#ffffff" stroke-width="4"/>
+    <circle cx="700" cy="610" r="25" fill="#173f6b" stroke="#ffffff" stroke-width="4"/>
+    <text x="700" y="370" class="marker-number">1</text>
+    <text x="700" y="490" class="marker-number">2</text>
+    <text x="700" y="610" class="marker-number">3</text>
+  </g>
+
+  <!-- Y-axis labels -->
+  <text x="250" y="242" text-anchor="end" class="axis-label">5 — Almost Certain</text>
+  <text x="250" y="270" text-anchor="end" class="axis-detail">เกือบแน่นอน</text>
+  <text x="250" y="362" text-anchor="end" class="axis-label">4 — Likely</text>
+  <text x="250" y="390" text-anchor="end" class="axis-detail">มีแนวโน้มเกิด</text>
+  <text x="250" y="482" text-anchor="end" class="axis-label">3 — Possible</text>
+  <text x="250" y="510" text-anchor="end" class="axis-detail">อาจเกิดขึ้น</text>
+  <text x="250" y="602" text-anchor="end" class="axis-label">2 — Unlikely</text>
+  <text x="250" y="630" text-anchor="end" class="axis-detail">ไม่น่าจะเกิด</text>
+  <text x="250" y="722" text-anchor="end" class="axis-label">1 — Rare</text>
+  <text x="250" y="750" text-anchor="end" class="axis-detail">เกิดได้น้อยมาก</text>
+  <text x="70" y="505" transform="rotate(-90 70 505)" text-anchor="middle" class="axis-title">Likelihood / โอกาสเกิด</text>
+
+  <!-- X-axis labels -->
+  <text x="340" y="824" text-anchor="middle" class="axis-label">1</text>
+  <text x="340" y="850" text-anchor="middle" class="axis-detail">Insignificant</text>
+  <text x="460" y="824" text-anchor="middle" class="axis-label">2</text>
+  <text x="460" y="850" text-anchor="middle" class="axis-detail">Minor</text>
+  <text x="580" y="824" text-anchor="middle" class="axis-label">3</text>
+  <text x="580" y="850" text-anchor="middle" class="axis-detail">Moderate</text>
+  <text x="700" y="824" text-anchor="middle" class="axis-label">4</text>
+  <text x="700" y="850" text-anchor="middle" class="axis-detail">Major</text>
+  <text x="820" y="824" text-anchor="middle" class="axis-label">5</text>
+  <text x="820" y="850" text-anchor="middle" class="axis-detail">Severe</text>
+  <text x="580" y="895" text-anchor="middle" class="axis-title">Impact / ผลกระทบ</text>
+
+  <!-- Scenario explanations -->
+  <g aria-label="RAG–PDPA scenarios">
+    <text x="955" y="190" class="legend-title">เส้นทางความเสี่ยงของ Use Case</text>
+
+    <circle cx="978" cy="246" r="22" fill="#173f6b"/>
+    <text x="978" y="246" class="marker-number">1</text>
+    <text x="1020" y="236" class="legend-head">ก่อนพิจารณา Controls ใหม่</text>
+    <text x="1020" y="270" class="legend-text">Impact 4 × Likelihood 4 = 16</text>
+    <text x="1020" y="300" class="legend-text">High Inherent Risk</text>
+
+    <line x1="978" y1="278" x2="978" y2="360" stroke="#173f6b" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <circle cx="978" cy="400" r="22" fill="#173f6b"/>
+    <text x="978" y="400" class="marker-number">2</text>
+    <text x="1020" y="388" class="legend-head">หลังใช้ RAG, Prompt และ Citation</text>
+    <text x="1020" y="420" class="legend-text">แต่ยังพบ Critical Failure</text>
+    <text x="1020" y="452" class="legend-text">4 × 3 = 12 • High Residual Risk</text>
+
+    <line x1="978" y1="432" x2="978" y2="514" stroke="#173f6b" stroke-width="4" marker-end="url(#arrow)"/>
+
+    <circle cx="978" cy="554" r="22" fill="#173f6b"/>
+    <text x="978" y="554" class="marker-number">3</text>
+    <text x="1020" y="542" class="legend-head">หลังเพิ่ม Mandatory Human Review</text>
+    <text x="1020" y="574" class="legend-text">ที่ทดสอบแล้วว่าทำงานได้จริง</text>
+    <text x="1020" y="606" class="legend-text">4 × 2 = 8 • Medium Residual Risk</text>
+  </g>
+
+  <!-- Risk-level legend -->
+  <g aria-label="Risk level legend">
+    <text x="955" y="678" class="legend-head">ช่วงคะแนนตัวอย่าง</text>
+    <rect x="955" y="702" width="28" height="28" rx="4" fill="#b9dda5"/>
+    <text x="995" y="723" class="small">Low 1–4</text>
+    <rect x="1090" y="702" width="28" height="28" rx="4" fill="#ffe39a"/>
+    <text x="1130" y="723" class="small">Medium 5–9</text>
+    <rect x="955" y="746" width="28" height="28" rx="4" fill="#f7b267"/>
+    <text x="995" y="767" class="small">High 10–16</text>
+    <rect x="1090" y="746" width="28" height="28" rx="4" fill="#e46c6c"/>
+    <text x="1130" y="767" class="small">Critical 17–25</text>
+  </g>
+
+  <rect x="940" y="804" width="670" height="95" rx="12" fill="#eaf3fb"/>
+  <text x="964" y="838" class="note-head">Controls ลด Likelihood มากกว่า Impact</text>
+  <text x="964" y="869" class="note-text">หากคำตอบผิดหลุดถึงผู้ใช้ ผลกระทบต่อสิทธิ</text>
+  <text x="964" y="893" class="note-text">ยังรุนแรงเท่าเดิม จึงต้องวัด Control Effectiveness</text>
+
+  <line x1="72" y1="930" x2="1608" y2="930" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="72" y="960" class="small">หมายเหตุ: Risk Matrix สีและช่วงคะแนนเป็นตัวอย่างวิธีประเมินขององค์กร ไม่ใช่สูตรหรือเกณฑ์บังคับของ NIST AI RMF</text>
+</svg>
