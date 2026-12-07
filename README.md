@@ -8,10 +8,10 @@
 | สไลด์ | กิจกรรม | เอกสาร |
 |---|---|---|
 | Part 1 (Module 2–4) หน้า 30 | ตัวอย่าง RAG–PDPA: เดินครบ 4 Functions ของ NIST AI RMF | [บทความตัวอย่าง RAG–PDPA](docs/articles/rag-pdpa-nist-ai-rmf-article-th.md) |
-| Part 2 (Module 5–8) หน้า 8 | Module 5 ส่วนที่ 1: ร่าง Table of Contents ของนโยบาย | [ตัวอย่างนโยบาย AI Governance ฉบับ 1.2](docs/policy/AI_Governance_Policy_Worked_Example_YOUR_ORG.md) |
+| Part 1 หน้า 43 | Module 4 ส่วนที่ 2 (เดิม Module 6): ตารางข้อกำหนดสำหรับกรณีใช้งาน AI ที่มีความเสี่ยงสูง | [ชุดเอกสาร Module 4 ส่วนที่ 2](docs/workshops/module-6/) |
+| Part 2 (Module 5, 7, 8) หน้า 8 | Module 5 ส่วนที่ 1: ร่าง Table of Contents ของนโยบาย | [ตัวอย่างนโยบาย AI Governance ฉบับ 1.2](docs/policy/AI_Governance_Policy_Worked_Example_YOUR_ORG.md) |
 | Part 2 หน้า 13 | Module 5 ส่วนที่ 2: Vision Statement | [ชุดเอกสาร Module 5](docs/workshops/module-5/) |
-| Part 2 หน้า 19 | Module 6: ตารางข้อกำหนดสำหรับกรณีใช้งาน AI ที่มีความเสี่ยงสูง | [ชุดเอกสาร Module 6](docs/workshops/module-6/) |
-| Part 2 หน้า 22 | Module 7: แผนดำเนินงาน 30/60/90 วัน | [ชุดเอกสาร Module 7](docs/workshops/module-7/) |
+| Part 2 หน้า 15 | Module 7: แผนดำเนินงาน 30/60/90 วัน | [ชุดเอกสาร Module 7](docs/workshops/module-7/) |
 
 ## ไฟล์ที่ดาวน์โหลดได้
 
@@ -19,7 +19,7 @@
 |---|---|
 | [แบบฟอร์ม Vision Statement (Word)](output/docx/AI_Governance_Workshop_M5_Vision_Statement_Worksheet_TH.docx?raw=1) | Module 5 ส่วนที่ 2 |
 | [ตัวอย่าง Vision Statement ที่กรอกครบ (Word)](output/docx/AI_Governance_Workshop_M5_Vision_Statement_Worked_Example_TH.docx?raw=1) | Module 5 ส่วนที่ 2 |
-| [แบบฝึกตารางข้อกำหนด 8 ด้าน พร้อมตัวอย่างกรอกครบ (Word)](output/docx/AI_Governance_Workshop_M6_High_Risk_Requirements_TH.docx?raw=1) | Module 6 |
+| [แบบฝึกตารางข้อกำหนด 8 ด้าน พร้อมตัวอย่างกรอกครบ (Word)](output/docx/AI_Governance_Workshop_M6_High_Risk_Requirements_TH.docx?raw=1) | Module 4 ส่วนที่ 2 (เดิม Module 6) |
 | [ตัวอย่างนโยบาย AI Governance ฉบับ 1.2 (Word)](output/docx/AI_Governance_Policy_Worked_Example_YOUR_ORG.docx?raw=1) | Module 5 ส่วนที่ 1 |
 | [ตัวอย่างนโยบาย AI Governance ฉบับ 1.2 (PDF)](output/pdf/AI_Governance_Policy_Worked_Example_YOUR_ORG.pdf) | Module 5 ส่วนที่ 1 |
 
@@ -32,4 +32,4 @@
 ## ข้อควรทราบ
 
 - ตัวอย่างนโยบายและตัวอย่างที่กรอกครบเป็น **ตัวอย่างประกอบการเรียน** องค์กรต้องปรับ ตรวจสอบ และอนุมัติเองก่อนนำไปใช้
-- Module 3, Module 4 และ Module 8 ไม่มีไฟล์แยก ขั้นตอนและแบบฟอร์มอยู่ในสไลด์
+- Module 3, Module 4 ส่วนที่ 1 (แบบคัดกรอง) และ Module 8 ไม่มีไฟล์แยก ขั้นตอนและแบบฟอร์มอยู่ในสไลด์
