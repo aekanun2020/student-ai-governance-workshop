@@ -150,12 +150,9 @@ NIST กำหนดผลลัพธ์ที่องค์กรควรท
 
 จากนั้นใช้ผลทดสอบเพื่อประมาณองค์ประกอบของเหตุการณ์ เช่น
 
-\[
-P(\text{harm reaches user}) \approx
-P(\text{critical model failure})
-\times P(\text{control fails to intercept})
-\times P(\text{user relies and acts})
-\]
+```math
+P(\text{harm reaches user}) \approx P(\text{critical model failure}) \times P(\text{control fails to intercept}) \times P(\text{user relies and acts})
+```
 
 สูตรนี้เป็นแบบจำลองเชิงแนวคิดเพื่อทำให้ทีมเห็นสายเหตุการณ์ ไม่ใช่สูตรบังคับของ NIST แต่สะท้อนหลักสำคัญว่า metric ทางเทคนิคเป็นหลักฐานส่วนหนึ่งของ Likelihood ไม่ใช่ Risk Level โดยตัวมันเอง
 
@@ -181,9 +178,9 @@ Inherent Risk คือระดับความเสี่ยงก่อน
 
 องค์กรอาจใช้ Risk Matrix 5×5 โดยคำนวณเชิงตัวอย่างว่า
 
-\[
+```math
 \text{Risk Score} = \text{Impact} \times \text{Likelihood}
-\]
+```
 
 ตัวอย่างช่วงคะแนนอาจกำหนดเป็น Low 1–4, Medium 5–9, High 10–16 และ Critical 17–25 อย่างไรก็ตาม ช่วงสีและคะแนนนี้เป็นเกณฑ์ที่องค์กรออกแบบ ไม่ใช่มาตรฐานบังคับของ NIST
 
@@ -348,19 +345,7 @@ Policy จึงควรกำหนดว่า “ระบบที่มี
 
 หรือเขียนเป็นสายการตัดสินใจได้ดังนี้
 
-\[
-\text{Context and Harm}
-\rightarrow
-\text{Risk Scenario}
-\rightarrow
-\text{Risk-based Testing}
-\rightarrow
-\text{Failure Evidence}
-\rightarrow
-\text{Residual Risk}
-\rightarrow
-\text{Approve / Hold / Stop}
-\]
+> Context and Harm → Risk Scenario → Risk-based Testing → Failure Evidence → Residual Risk → Approve / Hold / Stop
 
 นี่คือจุดที่ NIST AI RMF ทำให้ AI Testing ไม่ได้เป็นเพียงงานตรวจคุณภาพของโมเดล แต่กลายเป็นหลักฐานสำหรับการกำกับดูแลและการตัดสินใจขององค์กรอย่างแท้จริง
 
