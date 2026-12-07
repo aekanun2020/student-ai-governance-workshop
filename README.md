@@ -8,7 +8,8 @@
 | สไลด์ | กิจกรรม | เอกสาร |
 |---|---|---|
 | Part 1 (Module 2–4) หน้า 31 | ตัวอย่าง RAG–PDPA: เดินครบ 4 Functions ของ NIST AI RMF | [บทความตัวอย่าง RAG–PDPA](docs/articles/rag-pdpa-nist-ai-rmf-article-th.md) |
-| Part 1 หน้า 44 | Module 4 ส่วนที่ 2 (เดิม Module 6): ตารางข้อกำหนดสำหรับกรณีใช้งาน AI ที่มีความเสี่ยงสูง | [ชุดเอกสาร Module 4 ส่วนที่ 2](docs/workshops/module-6/) |
+| Part 1 หน้า 32 | กรณีจริง: ลองใช้ระบบ “ถาม PDPA” แล้วเทียบกับตัวอย่าง RAG–PDPA | [ข้อเท็จจริงของระบบ “ถาม PDPA”](docs/cases/ask-pdpa-real-system-th.md) |
+| Part 1 หน้า 45 | Module 4 ส่วนที่ 2 (เดิม Module 6): ตารางข้อกำหนดสำหรับกรณีใช้งาน AI ที่มีความเสี่ยงสูง | [ชุดเอกสาร Module 4 ส่วนที่ 2](docs/workshops/module-6/) |
 | Part 2 (Module 5, 7, 8) หน้า 8 | Module 5 ส่วนที่ 1: ร่าง Table of Contents ของนโยบาย | [ตัวอย่างนโยบาย AI Governance ฉบับ 1.2](docs/policy/AI_Governance_Policy_Worked_Example_YOUR_ORG.md) |
 | Part 2 หน้า 13 | Module 5 ส่วนที่ 2: Vision Statement | [ชุดเอกสาร Module 5](docs/workshops/module-5/) |
 | Part 2 หน้า 15 | Module 7: แผนดำเนินงาน 30/60/90 วัน | [ชุดเอกสาร Module 7](docs/workshops/module-7/) |
