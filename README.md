@@ -11,8 +11,9 @@
 | Part 1 หน้า 33 | กรณีจริง: ลองใช้ระบบ “ถาม PDPA” แล้วเทียบกับตัวอย่าง RAG–PDPA | [ข้อเท็จจริงของระบบ “ถาม PDPA”](docs/cases/ask-pdpa-real-system-th.md) |
 | Part 1 หน้า 35–36 | Module 4: ข้อกำหนดด้านความเสี่ยงของ ISO/IEC 42001 ที่ผู้สอนสรุปเป็น 8 ขั้น และการประเมินผลกระทบเทียบกับการประเมินความเสี่ยง | ไม่มีไฟล์แยก เนื้อหาอยู่ในสไลด์ |
 | Part 2 (Module 5, 7, 8) หน้า 5 | Module 5: Vision Statement (ทำก่อนโครงนโยบาย) | [ชุดเอกสาร Module 5](docs/workshops/module-5/) |
-| Part 2 หน้า 10 | Module 5: ร่าง Table of Contents ของนโยบาย | [ตัวอย่างนโยบาย AI Governance ฉบับ 1.2](docs/policy/AI_Governance_Policy_Worked_Example_YOUR_ORG.md) |
-| Part 2 หน้า 12 | Module 7: แผนดำเนินงาน 30/60/90 วัน | [ชุดเอกสาร Module 7](docs/workshops/module-7/) |
+| Part 2 หน้า 10–11 | Module 5: เติมสาระหลักให้โครงนโยบาย 10 ส่วน | [ตัวอย่างนโยบาย AI Governance ฉบับ 1.2](docs/policy/AI_Governance_Policy_Worked_Example_YOUR_ORG.md) |
+| Part 2 หน้า 12–13 | Module 7: ร่างแผนดำเนินงาน 30/60/90 วัน | [ชุดเอกสาร Module 7](docs/workshops/module-7/) |
+| Part 2 หน้า 15 | Module 8: ประกอบชุดเอกสารตั้งต้น 3 ชิ้น | ไม่มีไฟล์แยก ผู้เรียนใช้ผลงานจาก Module 5 และ 7 |
 
 ## เอกสารเสริม (ไม่อยู่ในสไลด์)
 
