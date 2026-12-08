@@ -10,7 +10,7 @@
 | Part 2 (Module 3, 5, 7) หน้า 14 | Module 3: ผู้เรียนลองใช้ระบบจริง “ถาม PDPA” แล้วตอบคำถาม 4 ข้อ (ใช้ระหว่างกิจกรรม) | [ข้อเท็จจริงของระบบ “ถาม PDPA”](docs/cases/ask-pdpa-real-system-th.md) |
 | Part 2 หน้า 14 | ตัวอย่างการบริหารความเสี่ยงของระบบ “ถาม PDPA”: กำกับ ระบุ ประเมิน และควบคุม (ใช้หลังกิจกรรม) | [ตัวอย่างการบริหารความเสี่ยงของระบบ “ถาม PDPA”](docs/cases/ask-pdpa-risk-example-th.md) |
 | Part 2 หน้า 16 | Module 5: Vision Statement (ทำก่อนโครงนโยบาย) | [ชุดเอกสาร Module 5](docs/workshops/module-5/) |
-| Part 2 หน้า 20 | Module 5: ผู้เรียนอ่านเล่มนโยบายฉบับสั้น ร่างวิสัยทัศน์ขององค์กรตนเอง แล้วเขียนข้อกำหนดนโยบาย 1 ข้อ | [นโยบายธรรมาภิบาล AI ฉบับสั้น: องค์กรเจ้าของระบบ “ถาม PDPA”](docs/policy/ask-pdpa-ai-policy-short-th.md) และ[ตัวอย่างนโยบาย AI Governance ฉบับ 1.2 (ฉบับเต็ม)](docs/policy/AI_Governance_Policy_Worked_Example_YOUR_ORG.md) |
+| Part 2 หน้า 20 | Module 5: ผู้เรียนอ่านเล่มนโยบายฉบับสั้น ร่างวิสัยทัศน์ขององค์กรตนเอง แล้วเขียนข้อกำหนดนโยบาย 1 ข้อ | [นโยบายธรรมาภิบาล AI ฉบับสั้น: องค์กรเจ้าของระบบ “ถาม PDPA”](docs/policy/ask-pdpa-ai-policy-short-th.md) |
 | Part 2 หน้า 21 | Module 7: ร่างแผนดำเนินงาน 30/60/90 วัน | [ชุดเอกสาร Module 7](docs/workshops/module-7/) |
 | ไม่มีหน้าในสไลด์ Part 2 | Module 8: ประกอบชุดเอกสารตั้งต้น 3 ชิ้น | ไม่มีไฟล์แยก ผู้เรียนใช้ผลงานจาก Module 5 และ 7 |
 
@@ -21,6 +21,8 @@
 ตารางนี้ถูกปรับครั้งที่ 3 ในวันเดียวกัน ให้ตรงกับสไลด์ Part 2 ฉบับ 22 หน้า ผู้สอนนำหน้าสไลด์ออก 7 หน้า คือหน้ากิจกรรมและหน้าแบบฝึกของ Module 5 หน้ากิจกรรมของ Module 7 หน้าของ Module 8 ทั้ง 2 หน้า หน้าคั่น และหน้า Conclusion เอกสารของกิจกรรมใน repo นี้ยังใช้ได้ตามเดิม Module 5 Vision Statement อยู่ที่หน้า 16 กิจกรรม Workshop ของ Module 5 อยู่ที่หน้า 20 และหน้าเปิดของ Module 7 อยู่ที่หน้า 21 ตารางฉบับก่อนปรับครั้งนี้อยู่ที่ `backup/README.2026-12-08-d.md`
 
 แถวของหน้า 20 ถูกปรับในวันเดียวกัน กิจกรรมของ Module 5 เปลี่ยนจากการเติมโครงนโยบาย 10 ส่วน เป็นการอ่านเล่มนโยบายฉบับสั้นที่เริ่มจากถ้อยแถลงวิสัยทัศน์ แล้วเขียนข้อกำหนด 1 ข้อ ตารางฉบับก่อนปรับครั้งนี้อยู่ที่ `backup/README.2026-12-08-e.md`
+
+ลิงก์ไปตัวอย่างนโยบาย AI Governance ฉบับ 1.2 ถูกนำออกจากหน้านี้ 3 แห่งในวันเดียวกัน คือลิงก์ในแถวของหน้า 20 และลิงก์ไฟล์ Word กับ PDF ในตารางไฟล์ดาวน์โหลด เพราะหลักสูตรรอบนี้ใช้เล่มนโยบายฉบับสั้นเล่มเดียว ฉบับก่อนปรับครั้งนี้อยู่ที่ `backup/README.2026-12-08-f.md` หัวข้อ “ไฟล์ที่ดาวน์โหลดได้” ถูกนำออกทั้งหัวข้อในรอบเดียวกัน เพราะหลักสูตรรอบนี้แจกเฉพาะเอกสารที่มีลิงก์จากสไลด์ และไฟล์ Word 3 ไฟล์ในหัวข้อนั้นไม่มีลิงก์จากสไลด์
 
 ## เอกสารเสริม (ไม่อยู่ในสไลด์)
 
@@ -36,16 +38,6 @@
 | เอกสาร | ใช้ทำอะไร |
 |---|---|
 | [บทความตัวอย่าง RAG–PDPA](docs/articles/rag-pdpa-nist-ai-rmf-article-th.md) | บทความอธิบายวิธีคิดของ NIST AI RMF ทั้ง 4 Functions ด้วยระบบสมมติ บทความนี้ไม่จำเป็นต่อกิจกรรมในห้องเรียน |
-
-## ไฟล์ที่ดาวน์โหลดได้
-
-| ไฟล์ | ใช้กับ |
-|---|---|
-| [แบบฟอร์ม Vision Statement (Word)](output/docx/AI_Governance_Workshop_M5_Vision_Statement_Worksheet_TH.docx?raw=1) | Module 5: Vision Statement |
-| [ตัวอย่าง Vision Statement ที่กรอกครบ (Word)](output/docx/AI_Governance_Workshop_M5_Vision_Statement_Worked_Example_TH.docx?raw=1) | Module 5: Vision Statement |
-| [แบบฝึกตารางข้อกำหนด 8 ด้าน พร้อมตัวอย่างกรอกครบ (Word)](output/docx/AI_Governance_Workshop_M6_High_Risk_Requirements_TH.docx?raw=1) | เอกสารเสริม: ตารางข้อกำหนด 8 ด้าน |
-| [ตัวอย่างนโยบาย AI Governance ฉบับ 1.2 (Word)](output/docx/AI_Governance_Policy_Worked_Example_YOUR_ORG.docx?raw=1) | Module 5: โครงนโยบาย |
-| [ตัวอย่างนโยบาย AI Governance ฉบับ 1.2 (PDF)](output/pdf/AI_Governance_Policy_Worked_Example_YOUR_ORG.pdf) | Module 5: โครงนโยบาย |
 
 ## หนังสือ
 
