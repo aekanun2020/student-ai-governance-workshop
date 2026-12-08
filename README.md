@@ -9,6 +9,7 @@
 |---|---|---|
 | Part 1 (Module 2–4) หน้า 32 | ตัวอย่าง RAG–PDPA: เดินครบ 4 Functions ของ NIST AI RMF | [บทความตัวอย่าง RAG–PDPA](docs/articles/rag-pdpa-nist-ai-rmf-article-th.md) |
 | Part 1 หน้า 33 | กรณีจริง: ลองใช้ระบบ “ถาม PDPA” แล้วเทียบกับตัวอย่าง RAG–PDPA | [ข้อเท็จจริงของระบบ “ถาม PDPA”](docs/cases/ask-pdpa-real-system-th.md) |
+| Part 2 หน้า 15–16 | ตัวอย่างการบริหารความเสี่ยงของระบบ “ถาม PDPA”: กำกับ ระบุ ประเมิน และควบคุม (เพิ่มเมื่อ 8 ธ.ค. 2026) | [ตัวอย่างการบริหารความเสี่ยงของระบบ “ถาม PDPA”](docs/cases/ask-pdpa-risk-example-th.md) |
 | Part 1 หน้า 35–36 | Module 4: ข้อกำหนดด้านความเสี่ยงของ ISO/IEC 42001 ที่ผู้สอนสรุปเป็น 8 ขั้น และการประเมินผลกระทบเทียบกับการประเมินความเสี่ยง | ไม่มีไฟล์แยก เนื้อหาอยู่ในสไลด์ |
 | Part 2 (Module 5, 7, 8) หน้า 5 | Module 5: Vision Statement (ทำก่อนโครงนโยบาย) | [ชุดเอกสาร Module 5](docs/workshops/module-5/) |
 | Part 2 หน้า 10–11 | Module 5: เติมสาระหลักให้โครงนโยบาย 10 ส่วน | [ตัวอย่างนโยบาย AI Governance ฉบับ 1.2](docs/policy/AI_Governance_Policy_Worked_Example_YOUR_ORG.md) |
