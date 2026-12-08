@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1680" height="980" viewBox="0 0 1680 980" role="img" aria-labelledby="title desc">
   <title id="title">Risk Matrix 5×5 สำหรับตัวอย่างระบบ “ถาม PDPA”</title>
-  <desc id="desc">ตารางความเสี่ยงห้าคูณห้า แสดงความเสี่ยง 3 ข้อของระบบถาม PDPA ข้อ 1 ลดจาก 12 High เป็น 8 Medium ข้อ 2 ลดจาก 16 High เป็น 4 Low และข้อ 3 คงที่ที่ 8 Medium ขนาดผลกระทบของทุกข้อคงเดิม มาตรการลดเฉพาะโอกาสเกิด</desc>
+  <desc id="desc">ตารางความเสี่ยงห้าคูณห้า แสดงความเสี่ยง 2 ข้อของระบบถาม PDPA ข้อ 1 ลดจาก 12 High เป็น 8 Medium และข้อ 2 ลดจาก 16 High เป็น 4 Low ขนาดผลกระทบของทุกข้อคงเดิม มาตรการลดเฉพาะโอกาสเกิด</desc>
   <defs>
     <style>
       text { font-family: "Noto Sans Thai", "Thonburi", "Tahoma", "Arial", sans-serif; fill: #172033; }
@@ -112,13 +112,10 @@
   <text x="734" y="370" class="mk">2</text>
   <circle cx="734" cy="730" r="22" fill="#ffffff" stroke="#173f6b" stroke-width="4"/>
   <text x="734" y="730" class="mkh">2</text>
-  <circle cx="460" cy="370" r="30" fill="none" stroke="#173f6b" stroke-width="4"/>
-  <circle cx="460" cy="370" r="22" fill="#173f6b" stroke="#ffffff" stroke-width="3"/>
-  <text x="460" y="370" class="mk">3</text>
-  <text x="950" y="200" class="legend-title">ความเสี่ยง 3 ข้อของระบบ “ถาม PDPA”</text>
+  <text x="950" y="200" class="legend-title">ความเสี่ยง 2 ข้อของระบบ “ถาม PDPA”</text>
   <circle cx="974" cy="262" r="22" fill="#173f6b" stroke="#ffffff" stroke-width="3"/>
   <text x="974" y="262" class="mk">1</text>
-  <text x="1014" y="269" class="legend-head">คำตอบไม่ครบ ผู้ถามตัดสินใจผิดทางกฎหมาย</text>
+  <text x="1014" y="269" class="legend-head">คำตอบผิดหรือไม่ครบ ผู้ถามตัดสินใจผิดทางกฎหมาย</text>
   <text x="1014" y="300" class="legend-text">ก่อนมีมาตรการ: ผลกระทบ 4 × โอกาสเกิด 3 = 12 (High)</text>
   <text x="1014" y="328" class="legend-text">ทางที่เลือก “ลด”: 4 × 2 = 8 (Medium)</text>
   <circle cx="974" cy="380" r="22" fill="#173f6b" stroke="#ffffff" stroke-width="3"/>
@@ -126,11 +123,6 @@
   <text x="1014" y="387" class="legend-head">ข้อมูลส่วนตัวของผู้ถามถูกผู้อื่นเห็น</text>
   <text x="1014" y="418" class="legend-text">ก่อนมีมาตรการ: ผลกระทบ 4 × โอกาสเกิด 4 = 16 (High)</text>
   <text x="1014" y="446" class="legend-text">ทางที่เลือก “หลีกเลี่ยง”: 4 × 1 = 4 (Low)</text>
-  <circle cx="974" cy="498" r="22" fill="#173f6b" stroke="#ffffff" stroke-width="3"/>
-  <text x="974" y="498" class="mk">3</text>
-  <text x="1014" y="505" class="legend-head">ระบบไม่ได้คำตอบ ผู้ถามเสียเวลา</text>
-  <text x="1014" y="536" class="legend-text">ก่อนมีมาตรการ: ผลกระทบ 2 × โอกาสเกิด 4 = 8 (Medium)</text>
-  <text x="1014" y="564" class="legend-text">ทางที่เลือก “ยอมรับ”: คะแนนคงที่ 8 (Medium)</text>
   <text x="950" y="628" class="legend-head">วิธีอ่านเครื่องหมาย</text>
   <circle cx="966" cy="662" r="13" fill="#173f6b"/>
   <text x="992" y="668" class="legend-text">ความเสี่ยงก่อนมีมาตรการ</text>
