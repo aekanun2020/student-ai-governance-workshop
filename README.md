@@ -1,16 +1,16 @@
 # AI Governance & Policy Framework Workshop — เอกสารสำหรับผู้เรียน
 
-เอกสารประกอบกิจกรรม Workshop ของหลักสูตร **AI Governance & Policy Framework Workshop** (Module 2–8)
+เอกสารประกอบกิจกรรม Workshop ของหลักสูตร **AI Governance & Policy Framework Workshop** (Module 2–5)
 ผู้เรียนเปิดเอกสารจากลิงก์ในสไลด์ หรือเลือกจากตารางด้านล่าง
 
 ## เอกสารตามหน้าสไลด์
 
 | สไลด์ | กิจกรรม | เอกสาร |
 |---|---|---|
-| Part 2 (Module 3, 5, 7) หน้า 14 | Module 3: ผู้เรียนลองใช้ระบบจริง “ถาม PDPA” แล้วตอบคำถาม 4 ข้อ (ใช้ระหว่างกิจกรรม) | [ข้อเท็จจริงของระบบ “ถาม PDPA”](docs/cases/ask-pdpa-real-system-th.md) |
+| Part 2 (Module 3, 4, 5) หน้า 14 | Module 3: ผู้เรียนลองใช้ระบบจริง “ถาม PDPA” แล้วตอบคำถาม 4 ข้อ (ใช้ระหว่างกิจกรรม) | [ข้อเท็จจริงของระบบ “ถาม PDPA”](docs/cases/ask-pdpa-real-system-th.md) |
 | Part 2 หน้า 14 | ตัวอย่างการบริหารความเสี่ยงของระบบ “ถาม PDPA”: กำกับ ระบุ ประเมิน และควบคุม (ใช้หลังกิจกรรม) | [ตัวอย่างการบริหารความเสี่ยงของระบบ “ถาม PDPA”](docs/cases/ask-pdpa-risk-example-th.md) |
-| Part 2 หน้า 20 | Module 5: ผู้เรียนอ่านเล่มนโยบายฉบับสั้น ร่างวิสัยทัศน์ขององค์กรตนเอง แล้วเขียนข้อกำหนดนโยบาย 1 ข้อ | [นโยบายธรรมาภิบาล AI ฉบับสั้น: องค์กรเจ้าของระบบ “ถาม PDPA”](docs/policy/ask-pdpa-ai-policy-short-th.md) |
-| Part 2 หน้า 21 | Module 7: ร่างแผนดำเนินงาน 30/60/90 วัน | [ชุดเอกสาร Module 7](docs/workshops/module-7/) |
+| Part 2 หน้า 20 | Module 4: ผู้เรียนอ่านเล่มนโยบายฉบับสั้น ร่างวิสัยทัศน์ขององค์กรตนเอง แล้วเขียนข้อกำหนดนโยบาย 1 ข้อ | [นโยบายธรรมาภิบาล AI ฉบับสั้น: องค์กรเจ้าของระบบ “ถาม PDPA”](docs/policy/ask-pdpa-ai-policy-short-th.md) |
+| Part 2 หน้า 21 | Module 5: ร่างแผนดำเนินงาน 30/60/90 วัน | [ชุดเอกสาร Module 5](docs/workshops/module-7/) |
 
 ## ข้อควรทราบ
 
